@@ -1,0 +1,20 @@
+Package: cfcli
+Version: 0.19.0-1
+Architecture: amd64
+Maintainer: Marcus Eliasson <marcus@bitcraze.io>
+Installed-Size: 40062
+Depends: curl, gnupg, libc6 (>= 2.39), libudev1 (>= 183)
+Filename: pool/main/cfcli/cfcli_0.19.0-1_amd64.deb
+Size: 7690500
+MD5sum: 698e42e6e95dfa919c05ea51641edb6a
+SHA1: e0ce10c1b8ef4fee48430f8ab02271fd12a97cf3
+SHA256: 6b0fa85c4a6b73f53c88247563f28e9b483c1aaed2585c55f603f7010319f045
+Section: utils
+Priority: optional
+Homepage: https://github.com/bitcraze/cfcli
+Description: Crazyflie command-line client
+ A command-line interface tool for managing and interacting with Crazyflie
+ drones.
+ Provides logging, parameter control, memory operations, and bootloader
+ functionality.
+
